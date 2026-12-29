@@ -12,9 +12,16 @@
 
   function forklaring(knapp) {
     var navn = knapp.getAttribute('data-navn');
+    // Navnet på salongen står i overskriften på kortet, eller øverst på salongens egen side
+    var kort = knapp.closest('.salong, .salongside');
+    var overskrift = kort && kort.querySelector('h1, h3');
+    var salong = overskrift ? overskrift.textContent.trim() : '';
     switch (knapp.getAttribute('data-forklaring')) {
       case 'bestilling':
-        return ['Bestill time', 'Denne knappen tar deg rett til salongens egen side for timebestilling.'];
+        return [
+          salong ? 'Bestill time hos ' + salong : 'Bestill time',
+          'Denne knappen tar deg rett til salongens egen side for timebestilling.'
+        ];
       case 'profil':
         return [navn, 'Denne knappen tar deg til salongens profil på ' + navn + '.'];
       default:
