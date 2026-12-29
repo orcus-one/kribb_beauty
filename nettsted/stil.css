@@ -130,6 +130,8 @@ button:focus-visible {
   font-family: var(--overskrift);
   font-size: 1em;
   font-weight: 800;
+  /* Samme snitt som i logofilene, uansett hvor stort navnet vises. */
+  font-variation-settings: 'opsz' 14;
   line-height: 0.98;
   letter-spacing: -0.03em;
 }
