@@ -82,11 +82,10 @@
             tilbyr, hvem som passer inn som kunde, og hva som er viktig for dem som jobber der.
           </p>
           <div class="salong-kontakt">
-            <span class="knapp">Bestill time</span>
-            <p class="salong-ellers">eller ring <span>000 00 000</span></p>
+            <button type="button" class="knapp" data-forklaring="bestilling">Bestill time</button>
             <ul class="salong-some" aria-label="Salong 1 i sosiale medier">
-              <li><span><i class="fa-brands fa-instagram" aria-hidden="true"></i>Instagram</span></li>
-              <li><span><i class="fa-brands fa-facebook" aria-hidden="true"></i>Facebook</span></li>
+              <li><button type="button" data-forklaring="profil" data-navn="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i>Instagram</button></li>
+              <li><button type="button" data-forklaring="profil" data-navn="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i>Facebook</button></li>
             </ul>
           </div>
         </div>
@@ -111,6 +110,17 @@
       </dl>
     </article>
 
+    <!-- Forklaringen som åpnes av knappene i eksemplene. Fjernes sammen med eksempel.js
+         når salongene er ekte. -->
+    <dialog class="forklaring" aria-labelledby="forklaring-tittel">
+      <h2 class="forklaring-tittel" id="forklaring-tittel"></h2>
+      <p class="forklaring-tekst"></p>
+      <p class="forklaring-merknad">
+        Salongene på siden er eksempler fram til vi åpner, så knappen fører ikke videre ennå.
+      </p>
+      <button type="button" class="knapp forklaring-lukk">Lukk</button>
+    </dialog>
+
   </main>
 
   <footer class="sidefot">
@@ -122,6 +132,7 @@
     </p>
   </footer>
 
+  <script src="eksempel.js"></script>
   <script src="maling.js"></script>
 
 </body>
