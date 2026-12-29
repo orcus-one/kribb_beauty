@@ -840,18 +840,10 @@ main > .salongene {
   font-size: clamp(2rem, 5.4vw, 3.1rem);
 }
 
-.forside-innledning > p:last-child {
-  margin: 0.9rem 0 0;
-  color: var(--dempet);
-  font-size: 1.12rem;
-}
-
 /* Overskrift for hver by over salongene som holder til der. */
 .by-topp {
   max-width: 46em;
-  margin: 2.25rem 0 1.5rem;
-  padding-top: 1.5rem;
-  border-top: 1.5px solid color-mix(in srgb, currentColor 14%, transparent);
+  margin: 0 0 1.5rem;
 }
 
 .by-topp h2 {
